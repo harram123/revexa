@@ -1,0 +1,12 @@
+import React from 'react';
+import Icon,{navIcons} from './Icon';
+import {followPage,pathForPage} from './navigation';
+const sections=[['Overview',['Dashboard']],['People & time',['People','Live workforce','Attendance','Leave','Overtime']],['Communication',['Messenger']],['Administration',['Permissions','Activity logs']],['Personal',['My profile']]];
+export default function WorkspaceSidebar({nav,page,unread,go,compact,onCompact,mobileNav,onMobile}){
+  const known=new Set(sections.flatMap(([,items])=>items));
+  const groups=[...sections,['Other',nav.filter(item=>!known.has(item))]];
+  return <aside className="enterprise-sidebar">
+    <div className="enterprise-brand-row"><a className="enterprise-brand" href={pathForPage('Dashboard')} onClick={e=>followPage(e,go,'Dashboard')} aria-label="VMA SERVICES dashboard"><span className="vma-sidebar-logo"><img className="vma-logo-full" src="/branding/vma-services.webp" alt="VMA SERVICES"/><img className="vma-logo-mark" src="/branding/vma-mark.png" alt="VMA SERVICES"/></span></a><button className="enterprise-collapse" type="button" onClick={onCompact} aria-label={compact?'Expand sidebar':'Collapse sidebar'} title={compact?'Expand sidebar':'Collapse sidebar'}><Icon name={compact?'right':'left'} size={16}/></button><button className="enterprise-mobile-toggle" type="button" aria-expanded={mobileNav} aria-controls="enterprise-navigation" onClick={onMobile}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d={mobileNav?'M6 6l12 12M18 6L6 18':'M4 6h16M4 12h16M4 18h16'}/></svg><span>{mobileNav?'Close':'Menu'}</span></button></div>
+    <div className="enterprise-nav" id="enterprise-navigation"><nav aria-label="Workspace navigation">{groups.map(([label,items])=>{const visible=items.filter(item=>nav.includes(item));return visible.length>0&&<div className="enterprise-nav-group" key={label}><small>{label}</small>{visible.map(item=><a key={item} href={pathForPage(item)} className={page===item?'nav active':'nav'} title={item} aria-label={item} aria-current={page===item?'page':undefined} onClick={e=>{followPage(e,go,item);if(mobileNav&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&e.button===0)onMobile()}}><Icon name={navIcons[item]} size={19}/><span>{item}</span>{item==='Messenger'&&(unread==='999+'||unread>0)&&<b className="nav-unread">{unread}</b>}</a>)}</div>})}</nav></div>
+  </aside>;
+}

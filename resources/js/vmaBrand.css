@@ -1,0 +1,7 @@
+/* Local brand assets, high contrast in both themes. */
+.vma-sidebar-logo{display:flex;align-items:center;justify-content:center;min-width:0;max-width:100%;background:#fff;padding:10px 8px;border:1px solid #e4ecee;border-radius:12px;min-height:44px}
+.vma-logo-full{display:block;width:100%;max-width:193px;height:auto;object-fit:contain}.vma-logo-mark{display:none;width:35px;height:35px;object-fit:contain}
+.enterprise-brand{flex:1;min-width:0}.enterprise-brand-row .enterprise-collapse{flex-shrink:0}
+.vma-auth-logo{display:inline-flex!important;align-self:flex-start;max-width:min(100%,320px);padding:14px 18px!important;background:#fff!important;border-radius:14px;box-shadow:0 6px 30px #001b3633}.vma-auth-logo img{width:100%;height:auto;display:block}
+@media(min-width:801px){.rail-compact .vma-logo-full{display:none}.rail-compact .vma-logo-mark{display:block}.rail-compact .vma-sidebar-logo{padding:4px}.rail-compact .enterprise-brand{flex:none}}
+@media(max-width:800px){.vma-logo-full{max-width:180px}.vma-sidebar-logo{padding:7px 9px;min-height:38px}}

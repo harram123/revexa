@@ -1,0 +1,76 @@
+/* VMA SERVICES logo palette. Keep semantic attendance/error/success colors distinct. */
+:root{--xp-brand:#081b5f;--xp-action:#0f8a8f;--xp-action-strong:#0a6f74;--xp-charcoal:#14213d;--xp-soft:#eef8f8;--xp-soft-2:#f7fbff;--xp-border:#d7e8ea;--xp-card-shadow:0 8px 26px rgba(8,27,95,.08)}
+html[data-theme=dark]{--xp-brand:#8fb3ff;--xp-action:#59c0c5;--xp-action-strong:#38a4aa;--xp-charcoal:#eef4ff;--xp-soft:#102733;--xp-soft-2:#132a36;--xp-border:#23404c;--xp-card-shadow:0 10px 28px rgba(0,0,0,.28)}
+
+.enterprise-shell .enterprise-sidebar{--accent:var(--xp-action);--soft:var(--xp-soft);background:linear-gradient(180deg,var(--card,#fff),var(--xp-soft-2));border-right:1px solid var(--xp-border);box-shadow:inset -1px 0 0 rgba(255,255,255,.35)}
+.enterprise-shell .enterprise-sidebar .enterprise-brand-row{border-bottom:1px solid color-mix(in srgb,var(--xp-border) 72%,transparent)}
+.enterprise-shell .enterprise-sidebar .vma-sidebar-logo{background:rgba(255,255,255,.72);border:1px solid color-mix(in srgb,var(--xp-border) 76%,white);box-shadow:0 6px 14px rgba(8,27,95,.06)}
+.enterprise-shell .enterprise-sidebar .enterprise-nav-group>small{color:color-mix(in srgb,var(--muted,#6b7280) 88%, var(--xp-brand) 12%);font-weight:800}
+.enterprise-shell .enterprise-sidebar .enterprise-nav a.nav{position:relative;color:color-mix(in srgb,var(--ink,#111827) 82%, var(--xp-brand) 18%);transition:background-color .16s ease,border-color .16s ease,color .16s ease,transform .16s ease;border:1px solid transparent}
+.enterprise-shell .enterprise-sidebar .enterprise-nav a.nav:hover{background:color-mix(in srgb,var(--xp-soft) 78%, white);border-color:color-mix(in srgb,var(--xp-border) 80%, white);color:var(--xp-brand);transform:translateX(1px)}
+.enterprise-shell .enterprise-sidebar .enterprise-nav a.nav.active{color:var(--xp-brand);background:linear-gradient(90deg,color-mix(in srgb,var(--xp-soft) 88%, white),color-mix(in srgb,var(--xp-soft) 42%, transparent));border-color:color-mix(in srgb,var(--xp-border) 86%, white);box-shadow:0 6px 16px rgba(8,27,95,.05)}
+.enterprise-shell .enterprise-sidebar .enterprise-nav a.nav.active .crm-icon{color:var(--xp-action)}
+.enterprise-shell .enterprise-sidebar .enterprise-nav a.nav.active:before{content:'';position:absolute;left:-9px;top:6px;bottom:6px;width:4px;border-radius:999px;background:linear-gradient(180deg,var(--xp-action),var(--xp-brand))}
+.enterprise-shell .enterprise-sidebar .nav-unread{background:linear-gradient(180deg,var(--xp-action),var(--xp-action-strong));color:#fff;box-shadow:0 4px 10px rgba(15,138,143,.18)}
+html[data-theme=dark] .enterprise-shell .enterprise-sidebar{background:linear-gradient(180deg,#0f1728,#0d1524)}
+html[data-theme=dark] .enterprise-shell .enterprise-sidebar .vma-sidebar-logo{background:rgba(19,31,50,.86);border-color:rgba(143,179,255,.12);box-shadow:none}
+html[data-theme=dark] .enterprise-shell .enterprise-sidebar .enterprise-nav a.nav{color:color-mix(in srgb,var(--ink,#f8fafc) 82%, var(--xp-brand) 18%)}
+html[data-theme=dark] .enterprise-shell .enterprise-sidebar .enterprise-nav a.nav:hover{background:rgba(89,192,197,.08);border-color:rgba(89,192,197,.14);color:#fff}
+html[data-theme=dark] .enterprise-shell .enterprise-sidebar .enterprise-nav a.nav.active{color:#fff;background:linear-gradient(90deg,rgba(89,192,197,.16),rgba(143,179,255,.08));border-color:rgba(89,192,197,.2)}
+
+.enterprise-shell .enterprise-sidebar .enterprise-nav a.nav:focus-visible{outline-offset:-2px}
+/* Fit the ten current Admin links comfortably in a laptop-height viewport. Keep
+   keyboard-accessible overflow at unusually short heights instead of clipping links. */
+@media(min-width:801px){
+ .enterprise-shell{grid-template-columns:230px minmax(0,1fr)}
+ .enterprise-shell.rail-compact{grid-template-columns:64px minmax(0,1fr)}
+ .enterprise-shell>.enterprise-sidebar .enterprise-brand-row{padding:16px 12px;gap:8px;flex-shrink:0}
+ .enterprise-shell>.enterprise-sidebar .vma-sidebar-logo{padding:8px;min-height:42px;border-radius:12px}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav{padding:12px 10px;overflow-y:auto;overscroll-behavior:contain}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav-group{gap:4px;margin-bottom:10px}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav-group:last-child{margin-bottom:0}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav-group>small{font-size:10px;padding:0 8px 3px;line-height:13px;letter-spacing:.8px}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav a.nav{min-height:38px;padding:8px 10px;gap:10px;font-size:12.5px;line-height:18px;border-radius:10px}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav a.nav .crm-icon{width:17px;height:17px}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav a.nav.active:before{left:-9px;top:5px;bottom:5px}
+ .enterprise-shell.rail-compact>.enterprise-sidebar .enterprise-brand-row{padding:8px 7px;gap:5px}
+ .enterprise-shell.rail-compact>.enterprise-sidebar .enterprise-nav{padding:7px}
+ .enterprise-shell.rail-compact>.enterprise-sidebar .enterprise-nav-group{padding-bottom:4px;margin-bottom:4px}
+ .enterprise-shell.rail-compact>.enterprise-sidebar .enterprise-nav a.nav{padding:6px;min-height:34px}
+ .enterprise-shell.rail-compact>.enterprise-sidebar .enterprise-nav a.nav.active:before{left:-7px}
+}
+@media(min-width:801px) and (max-height:640px){
+ .enterprise-shell>.enterprise-sidebar .enterprise-brand-row{padding:7px 10px}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav{padding-block:5px}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav-group{gap:1px;margin-bottom:5px}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav-group>small{font-size:9px;padding-bottom:2px;line-height:11px}
+ .enterprise-shell>.enterprise-sidebar .enterprise-nav a.nav{min-height:29px;padding-block:3px;line-height:18px}
+ .enterprise-shell.rail-compact>.enterprise-sidebar .enterprise-nav a.nav{min-height:30px;padding:4px}
+}
+/* Scoped dashboard surfaces; use more specific selectors than the old teal skin. */
+.enterprise-main .crm-dashboard.dash-next{--accent:var(--xp-action);--soft:var(--xp-soft);--dash-radius:16px;gap:20px}
+.enterprise-main .dash-next .dash-hero.vma-hero{min-height:142px;padding:25px 29px;background:radial-gradient(ellipse at 95% 0%,rgba(15,138,143,.24),transparent 53%),linear-gradient(120deg,#081b5f,#102a73 54%,#0f8a8f);border:1px solid #393238;border-radius:16px;box-shadow:0 7px 24px #17171c13}
+.enterprise-main .dash-next .dash-hero.vma-hero .dash-eyebrow{color:#c8f6f3;letter-spacing:1px}
+.enterprise-main .dash-next .dash-hero.vma-hero h2{color:#fff;font-weight:760;letter-spacing:-.9px}
+.enterprise-main .dash-next .dash-hero.vma-hero p{color:#e5dfe0;line-height:1.55}
+.enterprise-main .dash-next .dash-hero.vma-hero a.workspace-cta{color:var(--xp-brand);background:#fff;border-radius:9px}
+.enterprise-main .dash-next .dash-hero.vma-hero a.workspace-cta:hover{background:#e9fbfa}
+.enterprise-main .dash-next .vma-hero-logo{padding:10px 13px;border-radius:10px;max-width:185px;box-shadow:none}
+.enterprise-main .dash-next .dash-connection{color:#eefcff;background:#ffffff12;border-color:#ffffff2d}
+.enterprise-main .dash-next .dash-metric{min-height:136px;border-radius:13px;padding:15px 16px;box-shadow:var(--xp-card-shadow);border:1px solid var(--line)}
+.enterprise-main .dash-next .dash-metric.blue,.enterprise-main .dash-next .dash-metric.green{--metric-accent:var(--xp-action)}
+.enterprise-main .dash-next .dash-metric:before{display:block;top:0;left:0;bottom:0;width:3px;height:auto;border-radius:0;opacity:.85}
+.enterprise-main .dash-next .dash-metric strong{font-variant-numeric:tabular-nums;color:var(--ink)}
+.enterprise-main .dash-next .dash-metric:hover{border-color:var(--metric-accent)}
+.enterprise-main .dash-next .dash-chart,.enterprise-main .dash-next .dash-workforce .panel{border-radius:15px;box-shadow:var(--xp-card-shadow)}
+.enterprise-main .dash-next .dash-metric-link:hover{transform:none}
+.enterprise-main .dash-next .wf-clock .wf-time{background:linear-gradient(125deg,#0d245e,#0f8a8f);border-color:#1f8f96;border-radius:13px}
+.enterprise-main .dash-next .wf-clock .wf-time small{color:#d9fffd}
+.enterprise-main .dash-next .vma-timer-card:not(.overtime){--ring:var(--xp-action)}
+.enterprise-main .dash-next .wf-clock .wf-clock-actions>button:not(.secondary){background:linear-gradient(180deg,var(--xp-action),var(--xp-action-strong));color:#fff}
+.enterprise-main .dash-next .wf-clock .wf-clock-actions>button:not(.secondary):hover:not(:disabled){background:var(--xp-action-strong)}
+.enterprise-main .dash-next .dash-metrics{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:1100px){.enterprise-main .dash-next .dash-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.enterprise-main .dash-next .dash-hero.vma-hero{padding:20px;min-height:0}.enterprise-main .dash-next .dash-metric{min-height:120px;padding:12px}.enterprise-main .dash-next .vma-hero-logo{max-width:155px}}
+@media(max-width:360px){.enterprise-main .dash-next .dash-metrics{grid-template-columns:1fr}}
+html[data-theme=dark] .enterprise-shell .enterprise-sidebar .enterprise-nav a.nav.active{color:#fff;background:linear-gradient(90deg,rgba(89,192,197,.16),rgba(143,179,255,.08))}

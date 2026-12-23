@@ -1,0 +1,143 @@
+{
+  "_ShiftSchedule-BBohk1fy.css": {
+    "file": "assets/ShiftSchedule-BBohk1fy.css",
+    "src": "_ShiftSchedule-BBohk1fy.css"
+  },
+  "_ShiftSchedule-DOC01fsS.js": {
+    "file": "assets/ShiftSchedule-DOC01fsS.js",
+    "name": "ShiftSchedule",
+    "imports": [
+      "resources/js/main.jsx",
+      "_workforceFormat-BU6azbiC.js"
+    ],
+    "css": [
+      "assets/ShiftSchedule-BBohk1fy.css"
+    ]
+  },
+  "_liveWorkforce-DIdrJLXM.js": {
+    "file": "assets/liveWorkforce-DIdrJLXM.js",
+    "name": "liveWorkforce",
+    "imports": [
+      "_workforceFormat-BU6azbiC.js"
+    ]
+  },
+  "_workforceFormat-BU6azbiC.js": {
+    "file": "assets/workforceFormat-BU6azbiC.js",
+    "name": "workforceFormat",
+    "css": [
+      "assets/workforceFormat-DOiXd-zq.css"
+    ]
+  },
+  "_workforceFormat-DOiXd-zq.css": {
+    "file": "assets/workforceFormat-DOiXd-zq.css",
+    "src": "_workforceFormat-DOiXd-zq.css"
+  },
+  "resources/js/Chat.jsx": {
+    "file": "assets/Chat-BATei-ws.js",
+    "name": "Chat",
+    "src": "resources/js/Chat.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/main.jsx"
+    ],
+    "css": [
+      "assets/Chat-CdeekHDG.css"
+    ]
+  },
+  "resources/js/Dashboard.jsx": {
+    "file": "assets/Dashboard-BgxfjHUb.js",
+    "name": "Dashboard",
+    "src": "resources/js/Dashboard.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/main.jsx",
+      "resources/js/Workforce.jsx",
+      "_ShiftSchedule-DOC01fsS.js",
+      "_workforceFormat-BU6azbiC.js",
+      "_liveWorkforce-DIdrJLXM.js"
+    ],
+    "css": [
+      "assets/Dashboard-BQa_OciM.css"
+    ]
+  },
+  "resources/js/LiveWorkforce.jsx": {
+    "file": "assets/LiveWorkforce-B3nanJ-B.js",
+    "name": "LiveWorkforce",
+    "src": "resources/js/LiveWorkforce.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/main.jsx",
+      "_workforceFormat-BU6azbiC.js",
+      "_liveWorkforce-DIdrJLXM.js"
+    ],
+    "css": [
+      "assets/LiveWorkforce-CxU5P7W2.css"
+    ]
+  },
+  "resources/js/People.jsx": {
+    "file": "assets/People-BeMSVLHN.js",
+    "name": "People",
+    "src": "resources/js/People.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/main.jsx",
+      "_ShiftSchedule-DOC01fsS.js",
+      "_workforceFormat-BU6azbiC.js"
+    ],
+    "css": [
+      "assets/People-BFPaZ_V8.css"
+    ]
+  },
+  "resources/js/Permissions.jsx": {
+    "file": "assets/Permissions-C612Tu7O.js",
+    "name": "Permissions",
+    "src": "resources/js/Permissions.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/main.jsx"
+    ],
+    "css": [
+      "assets/Permissions-Ch9HvHVA.css"
+    ]
+  },
+  "resources/js/Security.jsx": {
+    "file": "assets/Security-C-QxE_HE.js",
+    "name": "Security",
+    "src": "resources/js/Security.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/main.jsx"
+    ]
+  },
+  "resources/js/Workforce.jsx": {
+    "file": "assets/Workforce-BaS-goZf.js",
+    "name": "Workforce",
+    "src": "resources/js/Workforce.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/main.jsx",
+      "_ShiftSchedule-DOC01fsS.js",
+      "_workforceFormat-BU6azbiC.js",
+      "_liveWorkforce-DIdrJLXM.js"
+    ]
+  },
+  "resources/js/main.jsx": {
+    "file": "assets/main-CEzSogvT.js",
+    "name": "main",
+    "src": "resources/js/main.jsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/Workforce.jsx",
+      "resources/js/LiveWorkforce.jsx",
+      "resources/js/Dashboard.jsx",
+      "resources/js/Chat.jsx",
+      "resources/js/Permissions.jsx",
+      "resources/js/People.jsx",
+      "resources/js/Security.jsx",
+      "resources/js/Security.jsx"
+    ],
+    "css": [
+      "assets/main-DlzP-y_a.css"
+    ]
+  }
+}

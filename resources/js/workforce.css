@@ -1,0 +1,76 @@
+.wf-page{display:grid;gap:20px;min-width:0}.wf-clock{display:grid;gap:16px;min-width:0}.wf-clock-top,.wf-list-title{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;flex-wrap:wrap}.wf-clock-top h2{margin:6px 0;display:flex;align-items:center;gap:9px}.wf-clock-top p,.wf-list-title p{margin:0}.wf-time{text-align:right;background:var(--soft);padding:12px 18px;border-radius:12px;min-width:170px}.wf-time strong{font-variant-numeric:tabular-nums;font-size:24px;display:block}.wf-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.wf-metric{padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:grid;gap:5px;min-width:0}.wf-metric strong{font-size:20px;font-variant-numeric:tabular-nums}.wf-clock-actions button{display:flex;align-items:center;gap:8px}.wf-hint{font-size:13px;color:var(--muted)}.wf-week{border-top:1px solid var(--line);padding-top:12px}.wf-week>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.wf-week>div>span{border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px}.wf-filters{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:18px 0}.wf-filters label{min-width:125px;flex:1;max-width:260px}.wf-list{min-width:0}.wf-table{width:100%;min-width:850px;font-size:13px}.wf-table td,.wf-table th{vertical-align:middle;white-space:nowrap}.wf-table td small{margin-top:4px}.wf-table td.wf-reason{white-space:pre-wrap;min-width:160px;max-width:300px;overflow-wrap:anywhere}.wf-empty{padding:24px;text-align:center}.wf-status{display:inline-block;padding:5px 9px;border-radius:20px;background:var(--soft);font-size:12px;font-weight:650;color:var(--ink)}.wf-status.good{background:#dcfce7;color:#166534}.wf-status.wait{background:#fef3c7;color:#92400e}.wf-status.bad{background:#ffe4e6;color:#9f1239}html[data-theme=dark] .wf-status.good{background:#163c31;color:#86efac}html[data-theme=dark] .wf-status.wait{background:#4b3519;color:#fde68a}html[data-theme=dark] .wf-status.bad{background:#4b2230;color:#fecdd3}.wf-leave-form{display:grid;gap:12px}.wf-leave-form h2,.wf-leave-form p{margin:0}.wf-leave-form>button{justify-self:start}.wf-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;align-items:end}.wf-error{background:#fff1f2;color:#9f1239;padding:10px;border:1px solid #fecdd3;border-radius:8px;overflow-wrap:anywhere;margin:0}html[data-theme=dark] .wf-error{background:#421f2a;color:#fecaca;border-color:#7f3546}.wf-reason{white-space:pre-wrap;overflow-wrap:anywhere}.wf-schedule{border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:12px;min-width:0}.wf-schedule legend{font-weight:650;padding:0 6px}.wf-checkbox{display:flex;align-items:center;gap:6px;text-transform:none}.wf-checkbox input{width:16px;min-width:16px;height:16px;margin:0}.wf-days{display:grid;gap:7px}.wf-day,.wf-day-head{display:grid;grid-template-columns:minmax(85px,1fr) minmax(0,1fr) minmax(0,1fr) minmax(55px,.7fr);gap:6px;align-items:center}.wf-day-head{font-size:11px;color:var(--muted);font-weight:600}.wf-day input:not([type=checkbox]){padding:7px 3px;min-width:0;font-size:12px}.wf-day label{font-size:12px}.wf-break-input small{font-size:10px;white-space:nowrap}.wf-copy-shift{font-size:12px}.wf-schedule-modal{width:min(680px,95vw)!important;max-width:680px!important;max-height:90vh;overflow:auto}.people-modal:has(.wf-schedule){width:min(680px,95vw);max-width:680px;max-height:90vh;overflow:auto}.wf-list .pager{margin-top:15px}.wf-clock .wf-metric small{line-height:1.3}@media(max-width:600px){.wf-time{text-align:left;width:100%}.wf-day,.wf-day-head{grid-template-columns:minmax(75px,.9fr) minmax(0,1fr) minmax(0,1fr) minmax(48px,.65fr);gap:4px}.wf-schedule{padding:7px}.wf-day label{font-size:10px}.wf-day input:not([type=checkbox]){font-size:10px}.wf-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.wf-metric strong{font-size:17px}.wf-filters label{max-width:none}}
+
+.wf-safety{padding:18px;margin-bottom:16px}.wf-safety summary{cursor:pointer;font-weight:650}.wf-safety p{margin:10px 0}.wf-safety-form{padding:14px 0;border-bottom:1px solid var(--border,#d7dce5);display:grid;gap:10px}.wf-safety-form h3{margin:4px 0}.wf-safety-form label{display:grid;gap:5px}.wf-holidays>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0}.wf-history pre{max-height:220px;overflow:auto;font-size:11px;white-space:pre-wrap;overflow-wrap:anywhere}.wf-history details{margin:8px 0}.wf-list .actions{flex-wrap:wrap}.wf-safety .wf-metrics{margin:12px 0}
+
+/* VMA live timer cards: real elapsed progress, not independent client counters. */
+.vma-timers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.vma-timer-card{--ring:#087e80;display:grid;gap:10px;justify-items:center;min-width:0;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--bg);position:relative}.vma-timer-card.overtime{--ring:#c47a22}.vma-timer-head{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.vma-timer-head>strong{font-size:14px;color:var(--ink)}.vma-timer-status{font-size:11px;color:var(--muted);font-weight:650;padding:4px 8px;background:var(--surface);border:1px solid var(--line);border-radius:999px}.vma-timer-dial{position:relative;width:clamp(142px,20vw,190px);aspect-ratio:1}.vma-timer-dial svg:not(.crm-icon){width:100%;height:100%;display:block;fill:none;stroke-width:9;stroke-linecap:round}.vma-ring-track{stroke:var(--line)}.vma-ring-progress{stroke:var(--ring);transition:stroke-dasharray .25s linear}.vma-dial-copy{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;text-align:center;pointer-events:none}.vma-dial-copy>.crm-icon{color:var(--ring)}.vma-dial-copy strong{font-size:clamp(16px,2vw,23px);letter-spacing:-.6px;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}.vma-dial-copy small{font-size:9px;letter-spacing:1.2px;color:var(--muted);font-weight:750}.vma-timer-card>p{font-size:12px;line-height:1.5;color:var(--muted);margin:0;text-align:center}.wf-clock .wf-time{background:linear-gradient(130deg,#062b48,#08787a);color:#fff;border-radius:16px;min-width:195px}.wf-clock .wf-time small{color:#d5f5f4}.wf-clock .wf-time strong{font-size:clamp(22px,3vw,30px);letter-spacing:-.7px;color:#fff}.wf-clock .wf-clock-actions{flex-wrap:wrap}.vma-attendance-pulse{margin:18px 0 12px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}.vma-pulse-title{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.vma-pulse-title small{color:var(--muted);font-size:11px}.vma-pulse-bar{display:flex;gap:2px;border-radius:8px;overflow:hidden;height:12px;margin:12px 0}.vma-pulse-bar>span{flex-basis:0;min-width:0}.vma-pulse-legend{display:flex;flex-wrap:wrap;gap:13px;font-size:12px;color:var(--muted)}.vma-pulse-legend>span{display:flex;align-items:center;gap:5px}.vma-pulse-legend i{width:9px;height:9px;border-radius:3px}.vma-attendance-pulse .present{background:#0c9488}.vma-attendance-pulse .absent{background:#d86170}.vma-attendance-pulse .approved_leave{background:#6284d3}.vma-attendance-pulse .incomplete{background:#d3a04a}html[data-theme=dark] .vma-timer-card{--ring:#48c6bb}html[data-theme=dark] .vma-timer-card.overtime{--ring:#efbb69}@media(max-width:530px){.vma-timers{grid-template-columns:1fr}.vma-timer-card{padding:14px}.vma-timer-dial{width:165px}}@media(prefers-reduced-motion:reduce){.vma-ring-progress{transition:none}}
+
+/* Clearly distinguish current schedule from a future assignment. */
+.wf-schedule-context{display:grid;gap:5px;padding:12px 14px;border:1px solid var(--line);border-left:3px solid #168587;border-radius:10px;background:var(--surface);overflow-wrap:anywhere}.wf-schedule-context strong{font-size:13px}.wf-schedule-context small{line-height:1.5;color:var(--muted)}.wf-schedule-modal .wf-schedule textarea{min-height:70px;resize:vertical}
+
+/* Keep save/apply controls visible even on small displays and long weekly schedules. */
+.crm-dialog-shell:has(.wf-schedule-modal){width:min(920px,calc(100% - 32px));overflow:hidden}
+.crm-dialog-shell .wf-schedule-modal{display:flex;flex-direction:column;overflow:hidden!important;max-height:calc(100dvh - 32px)!important;min-height:0;gap:0}
+.wf-schedule-modal>.crm-popup-header{flex-shrink:0;position:relative;top:auto}
+.wf-schedule-modal .wf-schedule-form{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;gap:0}
+.wf-schedule-scroll{overflow:auto;overscroll-behavior:contain;min-height:0;display:grid;gap:12px;padding:12px 4px 12px 0;align-content:start}
+.wf-schedule-edit{border:0;padding:0;margin:0;min-width:0}
+.wf-schedule-apply{border-left-color:#d89c3e}
+.wf-schedule-footer{flex:0 0 auto;display:grid;gap:8px;border-top:1px solid var(--line);background:var(--surface);padding:12px 0 0}
+.wf-schedule-footer .actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin:0}
+.wf-schedule-footer small{color:var(--muted)}
+@media(max-width:480px){.crm-dialog-shell:has(.wf-schedule-modal){width:calc(100% - 20px)}.crm-dialog-shell .wf-schedule-modal{max-height:calc(100dvh - 20px)!important}.wf-schedule-footer .actions>button{flex:1 1 130px}}
+
+.wf-cell-label {
+    display: none;
+}
+
+@media (max-width: 700px) {
+    .wf-records-table, .wf-records-table tbody {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .wf-records-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    .wf-records-table tr {
+        display: block;
+        padding: .35rem .65rem;
+        margin-bottom: .75rem;
+        border: 1px solid var(--line);
+        border-radius: .75rem;
+    }
+
+    .wf-records-table td {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        gap: .65rem;
+        align-items: baseline;
+        padding: .5rem 0;
+        white-space: normal;
+    }
+
+    .wf-records-table td:has(.wf-cell-value:empty) {
+        display: none;
+    }
+
+    .wf-cell-label {
+        display: block;
+        color: var(--muted);
+        font-weight: 650;
+        overflow-wrap: anywhere;
+    }
+
+    .wf-cell-value {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+}

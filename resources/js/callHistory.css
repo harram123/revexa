@@ -1,0 +1,42 @@
+/* Only the Messenger Calls tab. The original chat grid and mobile breakpoints are reused. */
+.ch-messenger .ch-subtitle{font-size:12px;color:var(--muted);margin:2px 0 10px;line-height:1.4}
+.ch-messenger .ch-scope{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:0 0 9px}
+.ch-messenger .ch-scope button{min-width:0;min-height:32px;background:var(--bg);color:var(--muted);font-size:11px;padding:6px;border:1px solid var(--chat-border);border-radius:7px}
+.ch-messenger .ch-scope button[aria-pressed=true]{color:var(--chat-green);background:var(--chat-hover);border-color:var(--chat-green)}
+.ch-messenger .ch-filter-toggle{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:34px;border:1px solid var(--chat-border);background:var(--surface);color:var(--ink);font-size:12px;padding:6px 10px}
+.ch-messenger .ch-list{min-height:0;overscroll-behavior:contain}
+.ch-messenger .ch-filters{display:grid;gap:9px;background:var(--bg);border:1px solid var(--chat-border);padding:11px;border-radius:10px;margin:2px 2px 8px}
+.ch-messenger .ch-filters label{display:grid;gap:4px;margin:0;font-size:11px;min-width:0;color:var(--muted)}
+.ch-messenger .ch-filters select,.ch-messenger .ch-filters input{min-width:0;max-width:100%;padding:7px 8px;font-size:12px;box-sizing:border-box}
+.ch-messenger .ch-filter-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.ch-messenger .ch-filter-actions button{font-size:12px;padding:8px}
+.ch-messenger .ch-call-row{align-items:flex-start;gap:9px;padding:12px 9px;min-height:76px}
+.ch-messenger .ch-call-row .cvchat-avatar{flex:none;align-self:center}
+.ch-messenger .ch-row-meta{min-width:0;display:flex;align-items:center}
+.ch-messenger .ch-row-status{font-weight:600;font-size:11px;display:flex;align-items:center;gap:5px;min-width:0;white-space:normal;overflow-wrap:anywhere;color:var(--muted)}
+.ch-messenger .ch-row-status svg{flex:none}
+.ch-messenger .ch-row-status.ch-missed,.ch-messenger .ch-row-status.ch-declined,.ch-messenger .ch-row-status.ch-expired{color:#c24249}
+.ch-messenger .ch-row-status.ch-ended,.ch-messenger .ch-row-status.ch-accepted{color:var(--chat-green)}
+.ch-messenger .ch-recipient{font-size:11px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ch-messenger .ch-list-empty{display:grid;justify-items:center;gap:9px;padding:32px 8px;text-align:center;color:var(--muted)}
+.ch-messenger .ch-list-empty svg{color:var(--chat-green)}
+.ch-messenger .ch-detail{background:var(--chat-wall);min-height:0;min-width:0;overflow:hidden}
+.ch-messenger .ch-detail-scroll{flex:1;min-height:0;overflow:auto;padding:24px;display:flex;align-items:flex-start;justify-content:center}
+.ch-messenger .ch-detail-card{width:100%;max-width:460px;min-width:0;display:grid;justify-items:center;gap:14px;border:1px solid var(--chat-border);background:var(--surface);border-radius:16px;padding:24px;box-shadow:0 5px 18px #102c4609}
+.ch-messenger .ch-detail-icon{width:64px;height:64px;border-radius:20px;background:var(--chat-hover);color:var(--chat-green);display:grid;place-items:center}
+.ch-messenger .ch-detail-card h2{font-size:21px;margin:0}
+.ch-messenger .ch-state{border-radius:20px;background:var(--bg);color:var(--ink);padding:5px 10px;font-size:12px;font-weight:650}
+.ch-messenger .ch-state.ch-missed,.ch-messenger .ch-state.ch-declined,.ch-messenger .ch-state.ch-expired{background:#ffe9e9;color:#9d2631}
+.ch-messenger .ch-state.ch-ended,.ch-messenger .ch-state.ch-accepted{background:#ddf5e7;color:#11613f}
+.ch-messenger .ch-participants{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:9px;max-width:100%;font-size:12px;color:var(--muted)}
+.ch-messenger .ch-person{display:flex;align-items:center;gap:7px;min-width:0;color:var(--ink)}
+.ch-messenger .ch-person .avatar{width:31px;height:31px;flex:none}
+.ch-messenger .ch-person strong{min-width:0;overflow-wrap:anywhere}
+.ch-messenger .ch-facts{width:100%;margin:0;min-width:0}
+.ch-messenger .ch-facts>div{display:grid;grid-template-columns:minmax(80px,1fr) minmax(0,1.4fr);gap:10px;padding:12px 0;border-top:1px solid var(--chat-border);font-size:12px;align-items:center}
+.ch-messenger .ch-facts dt{color:var(--muted)}
+.ch-messenger .ch-facts dd{margin:0;text-align:right;font-weight:600;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.ch-messenger .ch-callback{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--chat-green-strong);color:white;font-size:13px}
+.ch-messenger .ch-note{margin:0;color:var(--muted);font-size:11px;line-height:1.5;text-align:center}
+[data-theme=dark] .ch-messenger .ch-row-status.ch-missed,[data-theme=dark] .ch-messenger .ch-row-status.ch-declined,[data-theme=dark] .ch-messenger .ch-row-status.ch-expired{color:#ff9a9f}
+@media(max-width:760px){.ch-messenger .ch-detail-scroll{padding:12px}.ch-messenger .ch-detail-card{padding:16px;gap:12px}.ch-messenger .ch-facts>div{padding:10px 0}.ch-messenger .ch-scope button{font-size:12px}}

@@ -1,0 +1,58 @@
+/* Presentation-only overrides; existing Vite bundles and attendance handlers remain intact. */
+html:not([data-theme=dark]) body{--bg:#f6f8fc;--surface:#fff;--ink:#0f172a;--muted:#526176;--line:#e2e8f0;--soft:#edf3fc;--accent:#0e3180}
+html[data-theme=dark] body{--accent:#93b9ff}
+html body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
+html body .enterprise-shell .enterprise-sidebar,html body .enterprise-shell .enterprise-header{background:var(--surface);border-color:var(--line);box-shadow:none}
+html body .enterprise-shell .enterprise-nav a.nav{border-radius:8px;min-height:42px;box-shadow:none}
+html:not([data-theme=dark]) body .enterprise-shell .enterprise-nav a.nav.active{background:#0e3180;color:#fff;border-color:#0e3180}
+html:not([data-theme=dark]) body .enterprise-shell .enterprise-nav a.nav.active .crm-icon{color:#fff}
+html body .enterprise-shell .enterprise-nav a.nav.active:before{display:none}
+html body .enterprise-shell .panel,html body .enterprise-shell .dash-next .dash-metric{border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 8px #0f172a06;background:var(--surface)}
+html body .enterprise-shell .dash-next{gap:20px;--dash-radius:12px;--dash-card-shadow:none}
+html body .enterprise-shell .dash-next .vma-hero{background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:none;min-height:0;padding:20px 24px;border-radius:12px}
+html body .enterprise-shell .dash-next .vma-hero h2{color:var(--ink);font-size:clamp(23px,2.5vw,30px);letter-spacing:-.5px}
+html body .enterprise-shell .dash-next .vma-hero :is(p,.dash-eyebrow,.dash-connection){color:var(--muted)}
+html body .enterprise-shell .dash-next .vma-hero-logo{display:none}
+html body .enterprise-shell .dash-next .vma-hero .workspace-cta{background:var(--soft);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+html body .enterprise-shell .dash-next .dash-metric:before{display:none}
+html body .enterprise-shell .dash-next .dash-metric.blue{--metric-accent:#3569bc}
+html body .enterprise-shell .wf-clock{gap:18px}
+html body .enterprise-shell .wf-clock .wf-time{background:var(--soft);border:1px solid var(--line);border-radius:10px}
+html body .enterprise-shell .wf-clock .vma-timers{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:stretch;gap:16px}
+html body .enterprise-shell .wf-clock .vma-timer-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:none;padding:18px;--ring:#3674cc}
+html body .enterprise-shell .wf-clock .vma-timer-card.regular .vma-timer-dial{width:clamp(155px,22vw,210px)}
+html body .enterprise-shell .wf-clock .vma-timer-card.overtime{--ring:#b77924;align-content:center}
+html body .enterprise-shell .wf-clock .vma-timer-card.overtime .vma-timer-dial{width:112px}
+html body .enterprise-shell .wf-clock .vma-timer-card.overtime .vma-dial-copy strong{font-size:19px}
+html body .enterprise-shell .wf-clock .wf-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+html body .enterprise-shell .wf-clock .wf-metric{background:var(--bg);border-radius:10px;padding:15px}
+html body .enterprise-shell .wf-clock .wf-clock-actions>button:not(.secondary){background:#0e3180;color:white;border-color:#0e3180}
+html body .enterprise-shell .wf-clock .wf-clock-actions>button{border-radius:8px;min-height:42px}
+html body .enterprise-shell .tableScroll{border-radius:10px;max-width:100%;overflow-x:auto}
+html body .enterprise-shell :is(.people-table,.wf-table) th{background:var(--bg);color:var(--muted);font-weight:650}
+html body .enterprise-shell :is(.people-table,.wf-table) td{border-color:var(--line)}
+html body :is(button,a,input,select,textarea):focus-visible{outline:2px solid var(--accent,#3674cc);outline-offset:3px}
+@media(max-width:700px){html body .enterprise-shell .wf-clock .vma-timers{grid-template-columns:1fr}html body .enterprise-shell .wf-clock .wf-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}html body .enterprise-shell .dash-next .vma-hero{padding:16px}}
+@media(max-width:360px){html body .enterprise-shell .wf-clock .wf-metrics{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html body .enterprise-shell .dash-metric-link{transition:none;transform:none}}
+
+/* Dashboard contrast: shared Admin, HR and Employee hero. */
+html body #root .dash-next .dash-hero.vma-hero {background:linear-gradient(115deg,#101e55 0%,#143b70 60%,#08656e 100%) !important;color:#fff !important;border-color:#254b72 !important;}
+html body #root .dash-next .dash-hero.vma-hero h2 {color:#fff !important;}
+html body #root .dash-next .dash-hero.vma-hero p {color:#edf4ff !important;opacity:1 !important;}
+html body #root .dash-next .dash-hero.vma-hero .dash-eyebrow {color:#d5eaff !important;opacity:1 !important;}
+html body #root .dash-next .dash-hero.vma-hero .dash-connection {color:#fff !important;background:#123653 !important;border-color:#91b5cc !important;opacity:1 !important;}
+html body #root .dash-next .dash-hero.vma-hero a.workspace-cta {background:#fff !important;color:#102c60 !important;border-color:#fff !important;}
+html body #root .dash-next .dash-hero.vma-hero a.workspace-cta:hover {background:#e7efff !important;color:#102c60 !important;}
+html body #root .dash-next .dash-hero.vma-hero a.workspace-cta:focus-visible {outline:2px solid #fff !important;outline-offset:4px;}
+
+/* Production polish: preserve all table columns and keyboard access. */
+html body .enterprise-shell .enterprise-main{min-width:0}
+html body .enterprise-shell .tableScroll{overscroll-behavior-inline:contain;scrollbar-width:thin}
+html body .enterprise-shell .wf-table td:last-child{white-space:normal;min-width:110px}
+html body .enterprise-shell .wf-table td:last-child button{max-width:100%;white-space:normal}
+@media(max-width:700px){html body .enterprise-shell .wf-week{overflow-x:auto;max-width:100%}}
+@media(prefers-reduced-motion:reduce){html body .enterprise-shell :is(button,a){transition:none}}
+
+/* Keep wide attendance tables inside their scroll container on small screens. */
+@media(max-width:700px){html body .enterprise-shell .wf-page,html body .enterprise-shell .wf-list{min-width:0;max-width:100%}html body .enterprise-shell .wf-list .tableScroll{width:100%;overflow-x:auto}html body .enterprise-shell .wf-table td:last-child{min-width:110px}}
